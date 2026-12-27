@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T21:10:14.198Z",
-  "totalApps": 1121,
-  "detailCount": 902,
-  "cycleDay": 89,
+  "updatedAt": "2026-12-27T22:01:50.057Z",
+  "totalApps": 1125,
+  "detailCount": 903,
+  "cycleDay": 0,
   "apps": {
     "69da022e3fc1e71efb60f91b": {
       "_id": "69da022e3fc1e71efb60f91b",
@@ -348227,6 +348227,321 @@
           },
           "isApks": false,
           "downloadUrl": "https://market-beta.ziling.xin/download/6b0926d53741d98e955030ee?versionId=6b0926d53741d98e955030ef"
+        }
+      ]
+    },
+    "6b2de93a3e875f3e1a1bb00b": {
+      "_id": "6b2de93a3e875f3e1a1bb00b",
+      "name": "Water",
+      "packageName": "com.example.fingerprintfx",
+      "variantKey": "variant-1798170472814",
+      "variantName": "ARM64",
+      "iconKey": null,
+      "iconSource": "parsed",
+      "iconUrl": "https://market-beta.ziling.xin/download/icon/icons/com.example.fingerprintfx/ec75a720e898da249cf5db01d6eaef9b.png",
+      "logoKey": "icons/com.example.fingerprintfx/ec75a720e898da249cf5db01d6eaef9b.png",
+      "logoUrl": "https://market-beta.ziling.xin/download/icon/icons/com.example.fingerprintfx/ec75a720e898da249cf5db01d6eaef9b.png",
+      "category": "Tools",
+      "tags": [
+        "工具",
+        "视觉",
+        "实用"
+      ],
+      "description": "这是一个适用于OnyxUI，安卓11的工具箱，提供功能工具及视觉工具，详情见截图，使用需要Root权限（任意管理器皆可），还需要LSP（API102）\n补充说明：\n仅适用于OnyxUI，安卓11，其他系统使用风险请自行承担风险",
+      "developer": "梦",
+      "versionName": "2.8.8Release",
+      "versionCode": 184,
+      "size": 4164289,
+      "apkSize": 4164289,
+      "downloads": 8,
+      "rating": 5,
+      "ratingCount": 1,
+      "status": "active",
+      "createdAt": "2026-12-25T03:55:38.371Z",
+      "updatedAt": "2026-12-25T03:55:38.374Z",
+      "latestVersionAt": "2026-12-25T03:55:38.374Z",
+      "uploader": {
+        "_id": "6b2de31c3e875f3e1a1ba7aa",
+        "username": "梦.",
+        "nickname": "冰",
+        "avatarUrl": ""
+      },
+      "isApks": false,
+      "downloadUrl": "https://market-beta.ziling.xin/download/6b2de93a3e875f3e1a1bb00b?versionId=6b2de93a3e875f3e1a1bb00c",
+      "source": "自制",
+      "apkKey": "apks/com.example.fingerprintfx/184/8d502b1fa063dcafd82b7b2dba346919acfd8b791bff4aa158b60e799a76709f.apk",
+      "apkHash": "8d502b1fa063dcafd82b7b2dba346919acfd8b791bff4aa158b60e799a76709f",
+      "sha256": "8d502b1fa063dcafd82b7b2dba346919acfd8b791bff4aa158b60e799a76709f",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "minSdk": 30,
+      "targetSdk": 30,
+      "screenshotKeys": [
+        "screenshots/76422530a213c203c25bd6974ec0ea68.jpg",
+        "screenshots/bf6ca43c15209dff3dfe2ee496181867.jpg",
+        "screenshots/8ef10b66a9866e4576b4ae2838dd4a94.jpg"
+      ],
+      "currentVersionId": "6b2de93a3e875f3e1a1bb00c",
+      "currentMetaId": "6b2de93a3e875f3e1a1bb00a",
+      "versions": [],
+      "variants": [
+        {
+          "_id": "6b2de93a3e875f3e1a1bb00b",
+          "name": "Water",
+          "packageName": "com.example.fingerprintfx",
+          "variantKey": "variant-1798170472814",
+          "variantName": "ARM64",
+          "versionCode": 184,
+          "versionName": "2.8.8Release",
+          "status": "active",
+          "iconKey": "icons/com.example.fingerprintfx/ec75a720e898da249cf5db01d6eaef9b.png",
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/icons/com.example.fingerprintfx/ec75a720e898da249cf5db01d6eaef9b.png",
+          "downloads": 8,
+          "createdAt": "2026-12-25T03:55:38.371Z"
+        }
+      ],
+      "downloadLines": [
+        {
+          "name": "服务器直连",
+          "url": "https://market-beta.ziling.xin/download/direct/6b2de93a3e875f3e1a1bb00c",
+          "isAvailable": true
+        },
+        {
+          "name": "CF加速线路",
+          "url": "https://market-beta.ziling.xin/download/cf/6b2de93a3e875f3e1a1bb00c",
+          "isAvailable": true
+        }
+      ],
+      "auditLog": [],
+      "permissions": [],
+      "permissionDetails": [],
+      "hasInAppPurchases": false,
+      "iapDescription": null,
+      "recommendedApps": [
+        {
+          "_id": "69d8baa5cedefbbdbc07fa82",
+          "name": "AIDA64",
+          "packageName": "com.finalwire.aida64",
+          "variantKey": "default",
+          "variantName": null,
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.finalwire.aida64/94fd84095367f87b-207.png",
+          "logoKey": "apk-logos-v2/com.finalwire.aida64/94fd84095367f87b-207.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.finalwire.aida64/94fd84095367f87b-207.png",
+          "category": "Tools",
+          "tags": [
+            "工具"
+          ],
+          "description": "一个全方位查看设备真实性能配置的应用",
+          "developer": "AIDA64",
+          "versionName": "2.07",
+          "versionCode": 207,
+          "size": 4230044,
+          "apkSize": 4230044,
+          "downloads": 505,
+          "rating": 5,
+          "ratingCount": 3,
+          "status": "active",
+          "createdAt": "2026-04-10T08:53:57.697Z",
+          "updatedAt": "2026-11-23T23:41:14.146Z",
+          "latestVersionAt": "2026-11-23T23:41:14.146Z",
+          "uploader": {
+            "_id": "6abd984f434cd3b951f8f378",
+            "username": "2314265136",
+            "nickname": "猫猫很泪"
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/69d8baa5cedefbbdbc07fa82?versionId=6b04cf1a3741d98e954f7afd"
+        },
+        {
+          "_id": "6ac42c72cafe6590f415b6b5",
+          "name": "RoseLink",
+          "packageName": "cn.ikaile.ruoshui.client",
+          "variantKey": "default",
+          "variantName": "default",
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/cn.ikaile.ruoshui.client/83cdd7e3e7f6e7d6-5310.png",
+          "logoKey": "apk-logos-v2/cn.ikaile.ruoshui.client/83cdd7e3e7f6e7d6-5310.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/cn.ikaile.ruoshui.client/83cdd7e3e7f6e7d6-5310.png",
+          "category": "Tools",
+          "tags": [
+            "工具"
+          ],
+          "description": "弱水时砂旗下耳机控制软件",
+          "developer": "成都若水时砂科技有限公司",
+          "versionName": "3.8.0",
+          "versionCode": 5310,
+          "size": 70285024,
+          "apkSize": 70285024,
+          "downloads": 51,
+          "rating": 5,
+          "ratingCount": 5,
+          "status": "active",
+          "createdAt": "2026-10-05T23:02:10.067Z",
+          "updatedAt": "2026-10-05T23:02:10.074Z",
+          "latestVersionAt": "2026-10-05T23:02:10.074Z",
+          "uploader": {
+            "_id": "6ac3c1c5cafe6590f415aa37",
+            "username": "乂",
+            "nickname": "恸"
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/6ac42c72cafe6590f415b6b5?versionId=6ac42c72cafe6590f415b6b6"
+        },
+        {
+          "_id": "6a1b8ac5ab7dc62715f77af4",
+          "name": "底层探测器",
+          "packageName": "net.imknown.android.forefrontinfo",
+          "variantKey": "default",
+          "variantName": null,
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/net.imknown.android.forefrontinfo/77ab630fe7b9ae87-72.png",
+          "logoKey": "apk-logos-v2/net.imknown.android.forefrontinfo/77ab630fe7b9ae87-72.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/net.imknown.android.forefrontinfo/77ab630fe7b9ae87-72.png",
+          "category": "Tools",
+          "tags": [
+            "LowLevelDetector",
+            "信息",
+            "工具",
+            "查看",
+            "检测",
+            "测试",
+            "系统"
+          ],
+          "description": "检测 Treble、GSI、Mainline、APEX、system-as-root(SAR)、A/B 等。\n部分源代码参考了 Magisk、OpenGApps、TrebleInfo、TrebleCheck 等。",
+          "developer": "imknown",
+          "versionName": "1.18.7-Foss",
+          "versionCode": 72,
+          "size": 2376392,
+          "apkSize": 2376392,
+          "downloads": 34,
+          "rating": 5,
+          "ratingCount": 1,
+          "status": "active",
+          "createdAt": "2026-05-31T01:11:33.054Z",
+          "updatedAt": "2026-05-31T02:04:24.037Z",
+          "latestVersionAt": "2026-05-31T01:11:33.050Z",
+          "uploader": {
+            "_id": "6a1aba51ab7dc62715d280e6",
+            "username": "xhdhlb",
+            "nickname": null
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/6a1b8ac5ab7dc62715f77af4?versionId=6a1b8ac5ab7dc62715f77af6"
+        },
+        {
+          "_id": "6ad6ade07937c7bec407273a",
+          "name": "Wear Record",
+          "packageName": "com.recorder.wear",
+          "variantKey": "default",
+          "variantName": "default",
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.recorder.wear/d2bdaf05ae609035-2.png",
+          "logoKey": "apk-logos-v2/com.recorder.wear/d2bdaf05ae609035-2.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.recorder.wear/d2bdaf05ae609035-2.png",
+          "category": "Tools",
+          "tags": [
+            "录音机",
+            "工具"
+          ],
+          "description": "一个腕上录音机",
+          "developer": "YuhangJ",
+          "versionName": "1.1",
+          "versionCode": 2,
+          "size": 3762200,
+          "apkSize": 3762200,
+          "downloads": 25,
+          "rating": 5,
+          "ratingCount": 2,
+          "status": "active",
+          "createdAt": "2026-10-19T23:55:12.187Z",
+          "updatedAt": "2026-10-19T23:55:12.190Z",
+          "latestVersionAt": "2026-10-19T23:55:12.190Z",
+          "uploader": {
+            "_id": "69eb6b588adc3e3ba13405cb",
+            "username": "YuhangJ",
+            "nickname": "unknown"
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/6ad6ade07937c7bec407273a?versionId=6ad6ade07937c7bec407273b"
+        },
+        {
+          "_id": "69df6b65323db2fd87c710a4",
+          "name": "CX文件管理器",
+          "packageName": "com.cxinventor.file.explorer",
+          "variantKey": "default",
+          "variantName": null,
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.cxinventor.file.explorer/126971ea7db9e476-281.png",
+          "logoKey": "apk-logos-v2/com.cxinventor.file.explorer/126971ea7db9e476-281.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/com.cxinventor.file.explorer/126971ea7db9e476-281.png",
+          "category": "Tools",
+          "tags": [
+            "文件管理"
+          ],
+          "description": "CX文件管理器是一款强大的文件管理器，支持清理存储，挂载U盘sd卡，挂载网络存储，FTP服务",
+          "developer": "CX文件管理器",
+          "versionName": "2.8.1",
+          "versionCode": 281,
+          "size": 11344135,
+          "apkSize": 11344135,
+          "downloads": 262,
+          "rating": 5,
+          "ratingCount": 2,
+          "status": "active",
+          "createdAt": "2026-04-15T10:41:41.983Z",
+          "updatedAt": "2026-12-15T13:16:24.341Z",
+          "latestVersionAt": "2026-12-15T13:16:24.341Z",
+          "uploader": {
+            "_id": "69dd7bf1323db2fd87c1ebe7",
+            "username": "linYuX",
+            "nickname": "星落秋风"
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/69df6b65323db2fd87c710a4?versionId=6b213da805c6df10e9e647f0"
+        },
+        {
+          "_id": "6b04cd373741d98e954f7a4e",
+          "name": "Wraive+",
+          "packageName": "moye.wear.wraive.fe",
+          "variantKey": "default",
+          "variantName": "default",
+          "iconKey": null,
+          "iconSource": "parsed",
+          "iconUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/moye.wear.wraive.fe/927981b5cea701f7-24.png",
+          "logoKey": "apk-logos-v2/moye.wear.wraive.fe/927981b5cea701f7-24.png",
+          "logoUrl": "https://market-beta.ziling.xin/download/icon/apk-logos-v2/moye.wear.wraive.fe/927981b5cea701f7-24.png",
+          "category": "Tools",
+          "tags": [
+            "自行导入API"
+          ],
+          "description": "基于Wraive进行修改，优化了较多使用体验\r\nWraive是一款专为Android & WearOS智能手表打造的开源 AI 助手，支持多模型接入、语音对话与工具调用\r\n- 多模型接入：支持OpenAI、Anthropic、Google等模型服务，按供应商管理和切换模型\r\n- 自定义助手：创建不同用途的 AI 助手，配置提示词与生成参数\r\n- 丰富内容展示：支持Markdown、代码块，以及图片和文档附件\r\n- 会话管理：支持会话置顶、归档、临时对话、历史搜索与聊天记录导出\r\n- 联网搜索与工具调用：支持配置搜索服务和 MCP 工具，扩展 AI 能力\r\n- 记忆与世界书：支持长期记忆、世界书、快捷短语和提示词转换\r\n- 翻译工具：提供独立翻译工作台，方便在手表上快速翻译\r\n- WearOS适配：针对圆形屏幕、旋转表冠和底部边缘按钮设计，支持动态配色、自定义字体与中英文界面\n\n1.3.0更新主题：优化使用体验，高效学习\r\n\r\n- 新增会话时间轴，长按滚动条打开，可以快速定位以往对话\r\n- 新增公式查看功能，点击公式即可进入，支持无界放大、拖动\r\n- 新增思考过程流式展示（此版本不够优雅，后续会优化）\r\n- 重做翻译工作台，译文可编辑，支持快速切换目标语言、添加预设语言，左滑删除预设\r\n- 翻译工作台新增特色档位\"文言文→白话文\"，文言字词快速翻译，支持多义输出\r\n- 会话内输入消息按键改为双按钮，可快速切换思考与非思考模式\r\n- 快速问答模式和普通模式已合并\r\n- 主页UI优化，菜单移到上方\r\n- 进一步优化进入长会话的流畅度，大幅降低卡顿\r\n- 部分界面底部的返回按钮替换成回到顶部\r\n- 修复全局搜索无法定位到原消息位置的问题\r\n- 修复应用内更新无法完整显示更新日志的问题\r\n- 修复手机高密度屏幕下部分公式显示异常的问题",
+          "developer": "moye",
+          "versionName": "1.3.0",
+          "versionCode": 24,
+          "size": 3032418,
+          "apkSize": 3032418,
+          "downloads": 220,
+          "rating": 5,
+          "ratingCount": 1,
+          "status": "active",
+          "createdAt": "2026-11-23T23:33:11.646Z",
+          "updatedAt": "2026-12-15T13:16:38.784Z",
+          "latestVersionAt": "2026-12-15T13:16:38.784Z",
+          "uploader": {
+            "_id": "69f96945764a5273e69599d3",
+            "username": "SeenyDafa",
+            "nickname": "SeenyDafa"
+          },
+          "isApks": false,
+          "downloadUrl": "https://market-beta.ziling.xin/download/6b04cd373741d98e954f7a4e?versionId=6b213db605c6df10e9e6481a"
         }
       ]
     }
